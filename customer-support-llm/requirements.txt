@@ -1,0 +1,17 @@
+﻿# Install PyTorch separately according to your hardware/CUDA.
+transformers
+datasets
+accelerate
+peft
+trl
+bitsandbytes
+evaluate
+sacrebleu
+rouge-score
+bert-score
+pandas
+numpy
+matplotlib
+scikit-learn
+pyyaml
+jupyterlab
