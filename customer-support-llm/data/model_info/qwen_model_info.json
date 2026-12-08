@@ -1,0 +1,9 @@
+{
+    "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+    "total_parameters": 1543714304,
+    "num_layers": 28,
+    "hidden_size": 1536,
+    "num_attention_heads": 12,
+    "vocab_size": 151936,
+    "model_type": "qwen2"
+}
