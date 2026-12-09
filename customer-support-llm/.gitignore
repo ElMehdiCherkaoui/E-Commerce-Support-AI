@@ -1,6 +1,6 @@
 ﻿__pycache__/
 *.py[cod]
-.venv/
+.venv-gpu/
 venv/
 .ipynb_checkpoints/
 .env
